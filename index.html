@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B Guru Sai Tarun | Front End Developer</title>
+    <meta name="description" content="Portfolio of B Guru Sai Tarun — B.Sc Computer Science graduate and Front End Developer skilled in HTML5, CSS3, JavaScript, and Bootstrap.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-outline" id="cursorOutline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">Guru</span>
+                <span class="logo-dot">.</span>
+                <span class="logo-text-secondary">dev</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+                <a href="#education" class="nav-link" data-section="education">Education</a>
+                <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Available for new opportunities
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-greeting">Hello, I'm</span>
+                <span class="hero-name" id="heroName">
+                    <span class="name-char" style="--i:0">B</span>
+                    <span class="name-space">&nbsp;</span>
+                    <span class="name-char" style="--i:1">G</span><span class="name-char" style="--i:2">u</span><span class="name-char" style="--i:3">r</span><span class="name-char" style="--i:4">u</span>
+                    <span class="name-space">&nbsp;</span>
+                    <span class="name-char" style="--i:5">S</span><span class="name-char" style="--i:6">a</span><span class="name-char" style="--i:7">i</span>
+                    <span class="name-space">&nbsp;</span>
+                    <span class="name-char" style="--i:8">T</span><span class="name-char" style="--i:9">a</span><span class="name-char" style="--i:10">r</span><span class="name-char" style="--i:11">u</span><span class="name-char" style="--i:12">n</span>
+                </span>
+            </h1>
+            <div class="hero-role">
+                <span class="role-prefix">&gt;&gt;</span>
+                <span class="typing-text" id="typingText"></span>
+                <span class="typing-cursor">|</span>
+            </div>
+            <p class="hero-description">
+                B.Sc. Computer Science graduate with a strong foundation in <strong>front-end development</strong>, 
+                skilled in <strong>HTML5, CSS3, JavaScript, and Bootstrap</strong>. Passionate about building 
+                engaging user interfaces and eager to contribute to innovative projects.
+            </p>
+            <div class="hero-actions">
+                <a href="#experience" class="btn btn-primary">
+                    <span>View My Work</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <span>Get In Touch</span>
+                    <i class="fas fa-paper-plane"></i>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="2">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Companies</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="20">0</span><span class="stat-plus">%</span>
+                    <span class="stat-label">Engagement Boost</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="15">0</span><span class="stat-plus">%</span>
+                    <span class="stat-label">Downloads Growth</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="code-window">
+                <div class="code-header">
+                    <div class="code-dots">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <span class="code-title">guru.js</span>
+                </div>
+                <pre class="code-body"><code><span class="code-keyword">const</span> <span class="code-class">developer</span> = {
+  <span class="code-prop">name</span>: <span class="code-string">'B Guru Sai Tarun'</span>,
+  <span class="code-prop">role</span>: <span class="code-string">'Front End Developer'</span>,
+  <span class="code-prop">skills</span>: [
+    <span class="code-string">'HTML5'</span>, <span class="code-string">'CSS3'</span>,
+    <span class="code-string">'JavaScript'</span>, <span class="code-string">'Bootstrap'</span>
+  ],
+  <span class="code-prop">education</span>: <span class="code-string">'B.Sc Computers'</span>,
+  <span class="code-prop">passion</span>: <span class="code-string">'Building UIs'</span>,
+  <span class="code-prop">location</span>: <span class="code-string">'Hyderabad, India'</span>
+};</code></pre>
+            </div>
+        </div>
+        <div class="scroll-indicator" id="scrollIndicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;about&gt;</span>
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                <p class="section-subtitle">Get to know the developer behind the code</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <p class="about-text">
+                        I'm <strong>B Guru Sai Tarun</strong>, a B.Sc. Computer Science graduate with a strong 
+                        foundation in front-end development. I am skilled in <strong>HTML5, CSS3, JavaScript, 
+                        and Bootstrap</strong>.
+                    </p>
+                    <p class="about-text">
+                        I have professional experience working as a <strong>Junior Associate Coordinator at 
+                        Valmiki Group</strong> and previously as a <strong>Development Engineer Intern at 
+                        Edzon Tech Services</strong>, where I developed features for the Attendance Guru app 
+                        and boosted user engagement by 20%.
+                    </p>
+                    <p class="about-text">
+                        I'm passionate about creating engaging, responsive user interfaces and eager to contribute 
+                        to innovative and impactful projects in the tech industry.
+                    </p>
+                    <div class="about-info-grid">
+                        <div class="info-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <span class="info-label">Education</span>
+                                <span class="info-value">B.Sc Computers — Sree Vidyanikethan Institute of Management, Tirupati</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span class="info-label">Location</span>
+                                <span class="info-value">Hyderabad, India</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span class="info-label">Email</span>
+                                <span class="info-value">gurusaitarun999@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <span class="info-label">Phone</span>
+                                <span class="info-value">+91 88860 76770</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="tech-orbit">
+                        <div class="orbit-center">
+                            <span>UI</span>
+                        </div>
+                        <div class="orbit-ring ring-1">
+                            <div class="orbit-item" style="--angle: 0deg"><i class="fab fa-html5"></i></div>
+                            <div class="orbit-item" style="--angle: 120deg"><i class="fab fa-css3-alt"></i></div>
+                            <div class="orbit-item" style="--angle: 240deg"><i class="fab fa-js-square"></i></div>
+                        </div>
+                        <div class="orbit-ring ring-2">
+                            <div class="orbit-item" style="--angle: 60deg"><i class="fab fa-bootstrap"></i></div>
+                            <div class="orbit-item" style="--angle: 180deg"><i class="fab fa-git-alt"></i></div>
+                            <div class="orbit-item" style="--angle: 300deg"><i class="fab fa-angular"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-close">
+                <span class="section-tag">&lt;/about&gt;</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;experience&gt;</span>
+                <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+                <p class="section-subtitle">My professional journey so far</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-reveal>
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Junior Associate Coordinator</h3>
+                                <span class="company">VALMIKI GROUP</span>
+                            </div>
+                            <span class="timeline-date">04-10-2024 – Present</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Conducted first-round calls and scheduled client appointments.</li>
+                            <li>Handled agreement renewals and client documentation.</li>
+                            <li>Managed new onboarding processes, including Zoho CRM updates.</li>
+                            <li>Made follow-up calls to ensure lead conversion and client engagement.</li>
+                            <li>Supported sales team with lead management and daily operations.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-reveal>
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Development Engineer Intern</h3>
+                                <span class="company">EDZON TECH SERVICES PRIVATE LIMITED</span>
+                            </div>
+                            <span class="timeline-date">20-02-2024 – 28-09-2024</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Developed new features for the Attendance Guru app, boosting user engagement by 20%.</li>
+                            <li>Conducted market research, leading to a 15% increase in app downloads.</li>
+                            <li>Collected and updated student data; managed onboarding.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="section-close">
+                <span class="section-tag">&lt;/experience&gt;</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education" id="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;education&gt;</span>
+                <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+                <p class="section-subtitle">Academic background and qualifications</p>
+            </div>
+            <div class="education-grid">
+                <div class="edu-card" data-reveal>
+                    <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>B. Sc — Computers</h3>
+                    <p class="edu-institute">Sree Vidyanikethan Institute of Management, Tirupati</p>
+                    <div class="edu-meta">
+                        <span><i class="fas fa-calendar-alt"></i> Graduated: August 2022</span>
+                        <span><i class="fas fa-star"></i> Grade: 7.10</span>
+                    </div>
+                </div>
+                <div class="edu-card" data-reveal>
+                    <div class="edu-icon"><i class="fas fa-school"></i></div>
+                    <h3>Intermediate</h3>
+                    <p class="edu-institute">Narayana Junior College</p>
+                    <div class="edu-meta">
+                        <span><i class="fas fa-calendar-alt"></i> Passed: Mar 2019</span>
+                        <span><i class="fas fa-star"></i> Grade: 6.94</span>
+                    </div>
+                </div>
+                <div class="edu-card" data-reveal>
+                    <div class="edu-icon"><i class="fas fa-book"></i></div>
+                    <h3>SSC</h3>
+                    <p class="edu-institute">Narayana High School</p>
+                    <div class="edu-meta">
+                        <span><i class="fas fa-calendar-alt"></i> Passed: June 2017</span>
+                        <span><i class="fas fa-star"></i> Grade: 9.0</span>
+                    </div>
+                </div>
+            </div>
+            <div class="section-close">
+                <span class="section-tag">&lt;/education&gt;</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;skills&gt;</span>
+                <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+                <p class="section-subtitle">Technologies and tools I work with</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                    <h3>HTML5</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+                </div>
+                <div class="skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                    <h3>CSS3</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                </div>
+                <div class="skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fab fa-js-square"></i></div>
+                    <h3>JavaScript (ES6+)</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                </div>
+                <div class="skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fab fa-angular"></i></div>
+                    <h3>Angular (v10–17)</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+                </div>
+                <div class="skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fas fa-stream"></i></div>
+                    <h3>RxJS &amp; NgRx</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+                </div>
+                <div class="skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fab fa-bootstrap"></i></div>
+                    <h3>Bootstrap</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                </div>
+                <div class="skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fas fa-plug"></i></div>
+                    <h3>RESTful APIs</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+                </div>
+                <div class="skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+                    <h3>Git &amp; GitHub</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                </div>
+                <div class="skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <h3>VS Code</h3>
+                    <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+                </div>
+            </div>
+            <div class="section-close">
+                <span class="section-tag">&lt;/skills&gt;</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;contact&gt;</span>
+                <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+                <p class="section-subtitle">I'm always open to new opportunities and collaborations</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>Feel free to reach out if you're looking for a developer, have a question, or just want to connect.</p>
+                    <div class="contact-items">
+                        <a href="mailto:gurusaitarun999@gmail.com" class="contact-item" id="contact-email">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">gurusaitarun999@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:+918886076770" class="contact-item" id="contact-phone">
+                            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div>
+                                <span class="contact-label">Phone</span>
+                                <span class="contact-value">+91 88860 76770</span>
+                            </div>
+                        </a>
+                        <a href="#" class="contact-item" id="contact-location">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">Hyderabad, India</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Your Name</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Your Email</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" required placeholder=" ">
+                        <label for="subject">Subject</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" required placeholder=" "></textarea>
+                        <label for="message">Message</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+            <div class="section-close">
+                <span class="section-tag">&lt;/contact&gt;</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>
+                    <span class="logo-text">Guru</span>
+                    <span class="logo-dot">.</span>
+                    <span class="logo-text-secondary">dev</span>
+                    <span class="logo-bracket">/&gt;</span>
+                </div>
+                <div class="footer-socials">
+                    <a href="mailto:gurusaitarun999@gmail.com" aria-label="Email" id="footer-email"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+918886076770" aria-label="Phone" id="footer-phone"><i class="fas fa-phone-alt"></i></a>
+                </div>
+                <p class="footer-text">
+                    &copy; 2025 B Guru Sai Tarun. Crafted with <i class="fas fa-heart" style="color: var(--accent-rose);"></i>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
